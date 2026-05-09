@@ -19,7 +19,7 @@ jobs:
       - name: Run build script
         run: |
           sudo apt-get install binutils-aarch64-linux-gnu cpio -y
-          export KBUILD_BUILD_USER=nobody
+          export KBUILD_BUILD_USER=nobod
           export KBUILD_BUILD_HOST=android-build
           source build.sh
           echo "ZIPNAME=${ZIPNAME}" >> $GITHUB_ENV
